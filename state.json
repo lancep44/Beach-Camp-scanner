@@ -1,14 +1,14 @@
 {
   "campgrounds": {},
-  "consecutive_failures": 407,
-  "failures_since_heartbeat": 407,
+  "consecutive_failures": 408,
+  "failures_since_heartbeat": 408,
   "last_error_email_utc": null,
   "last_error_signature": null,
   "last_heartbeat_utc": null,
   "last_run_status": "error",
-  "last_run_utc": "2026-12-29T19:50:44+00:00",
+  "last_run_utc": "2026-12-30T01:11:06+00:00",
   "last_success_utc": null,
-  "polls_since_heartbeat": 407,
+  "polls_since_heartbeat": 408,
   "schema_version": 1,
   "target": {
     "arrival": null,
